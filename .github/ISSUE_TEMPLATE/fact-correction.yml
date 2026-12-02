@@ -1,0 +1,29 @@
+name: Fact correction
+description: Report a wrong date, article, threshold or framework mapping.
+title: "Fact correction: "
+labels: ["fact-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please do not paste company data or anything from your own check - only the statement and the source.
+  - type: input
+    id: location
+    attributes:
+      label: Where is the statement?
+      description: File and section, for example references/frameworks.md, row `training`.
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: What does it say, and what is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: The primary source that shows the correct version (article and paragraph, Official Journal, NIST, OWASP page). Secondary sources are welcome as extra context.
+    validations:
+      required: true
