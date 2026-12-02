@@ -1,0 +1,25 @@
+{
+  "name": "ai-governance-check",
+  "displayName": "AI Governance Check",
+  "version": "0.3.0",
+  "description": "First-pass AI governance check for small and medium businesses: an interview, an inventory of AI systems with roles and EU AI Act risk tiers, and a gap report that links each gap to NIST AI RMF, ISO/IEC 42001 and OWASP. A draft for human review, not legal advice.",
+  "author": {
+    "name": "30Elevate",
+    "url": "https://30elevate.com"
+  },
+  "homepage": "https://github.com/30Elevate/ai-governance-check",
+  "repository": "https://github.com/30Elevate/ai-governance-check",
+  "privacyPolicyUrl": "https://30elevate.com/en/privacy-policy",
+  "supportUrl": "https://github.com/30Elevate/ai-governance-check/issues",
+  "license": "MIT",
+  "keywords": [
+    "ai-governance",
+    "eu-ai-act",
+    "nist-ai-rmf",
+    "iso-42001",
+    "owasp-llm",
+    "compliance",
+    "smb",
+    "claude-skills"
+  ]
+}

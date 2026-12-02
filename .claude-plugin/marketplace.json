@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ai-governance-check",
+  "description": "First-pass AI governance check for small and medium businesses: EU AI Act plus NIST AI RMF, ISO/IEC 42001 and OWASP references, as Claude skills.",
+  "owner": {
+    "name": "30Elevate",
+    "url": "https://30elevate.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-governance-check",
+      "displayName": "AI Governance Check",
+      "source": "./",
+      "description": "Interviews the company, inventories its AI systems by role and risk tier, and produces a gap report that links each gap to the EU AI Act and to NIST AI RMF, ISO/IEC 42001 and OWASP. A draft for human review - not legal advice.",
+      "author": {
+        "name": "30Elevate",
+        "url": "https://30elevate.com"
+      }
+    }
+  ]
+}
